@@ -1,0 +1,27 @@
+﻿# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+~$*
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Node / Web
+node_modules/
+.next/
+dist/
+build/
+
+# Flutter
+.dart_tool/
+**/windows/flutter/ephemeral/
+**/build/
+*.pdb

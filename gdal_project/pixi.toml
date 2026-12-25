@@ -1,0 +1,12 @@
+[workspace]
+authors = ["ihussainb <hussainbagasrawala7@gmail.com>"]
+channels = ["conda-forge"]
+name = "gdal_project"
+platforms = ["win-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+gdal = ">=3.10.2,<4"
+libgdal-jp2openjpeg = ">=3.10.2,<4"
